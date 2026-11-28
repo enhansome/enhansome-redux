@@ -18,7 +18,7 @@
             "open_issues": 17,
             "owner": "reduxjs",
             "repo": "redux",
-            "stars": 61423,
+            "stars": 61426,
             "topics": [
               "redux"
             ]
@@ -743,10 +743,10 @@
                 "language": "JavaScript",
                 "license": "MIT",
                 "last_commit": "2023-03-23T21:35:09Z",
-                "open_issues": 141,
+                "open_issues": 142,
                 "owner": "react-boilerplate",
                 "repo": "react-boilerplate",
-                "stars": 29431,
+                "stars": 29429,
                 "topics": [
                   "i18n",
                   "immer",
@@ -829,7 +829,7 @@
                 "open_issues": 130,
                 "owner": "dvdzkwsk",
                 "repo": "react-redux-starter-kit",
-                "stars": 10209,
+                "stars": 10208,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:37:06.588Z"
@@ -876,7 +876,7 @@
                 "open_issues": 57,
                 "owner": "Hashnode",
                 "repo": "mern-starter",
-                "stars": 5130,
+                "stars": 5129,
                 "topics": [
                   "archived",
                   "deprecated",
@@ -2409,7 +2409,7 @@
                     "id": 56515832,
                     "language": "TypeScript",
                     "license": "MIT",
-                    "last_commit": "2026-10-12T16:44:42Z",
+                    "last_commit": "2026-11-28T11:07:48Z",
                     "open_issues": 14,
                     "owner": "LouisBarranqueiro",
                     "repo": "reapop",
@@ -2575,7 +2575,7 @@
                     "open_issues": 1,
                     "owner": "endograph",
                     "repo": "redux-persist",
-                    "stars": 12950,
+                    "stars": 12951,
                     "topics": [
                       "persistor",
                       "redux",
@@ -2643,7 +2643,7 @@
                     "open_issues": 58,
                     "owner": "LogRocket",
                     "repo": "redux-logger",
-                    "stars": 5710,
+                    "stars": 5709,
                     "topics": [
                       "angular",
                       "react",
@@ -4206,11 +4206,11 @@
                     "id": 38565895,
                     "language": "TypeScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-27T15:30:14Z",
+                    "last_commit": "2026-11-28T16:56:12Z",
                     "open_issues": 149,
                     "owner": "reduxjs",
                     "repo": "redux-devtools",
-                    "stars": 14374,
+                    "stars": 14375,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:37:06.588Z"
@@ -4231,7 +4231,7 @@
                     "open_issues": 265,
                     "owner": "zalmoxisus",
                     "repo": "redux-devtools-extension",
-                    "stars": 13430,
+                    "stars": 13429,
                     "topics": [
                       "debug",
                       "devtools",
@@ -4287,7 +4287,7 @@
                     "open_issues": 1,
                     "owner": "reactjs",
                     "repo": "react-router-redux",
-                    "stars": 7729,
+                    "stars": 7728,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:37:06.588Z"
@@ -4456,7 +4456,7 @@
                     "open_issues": 12,
                     "owner": "ForbesLindesay",
                     "repo": "redux-optimist",
-                    "stars": 772,
+                    "stars": 771,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:37:06.588Z"
@@ -4655,7 +4655,7 @@
                     "id": 103126229,
                     "language": "JavaScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-25T20:28:44Z",
+                    "last_commit": "2026-11-28T00:30:28Z",
                     "open_issues": 109,
                     "owner": "klis87",
                     "repo": "redux-requests",
@@ -7895,8 +7895,8 @@
             "id": 41117523,
             "language": "Ruby",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T09:46:32Z",
-            "open_issues": 100,
+            "last_commit": "2026-11-28T21:35:39Z",
+            "open_issues": 96,
             "owner": "shakacode",
             "repo": "react_on_rails",
             "stars": 5190,
@@ -8201,7 +8201,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:09:58.134Z",
+    "last_updated": "2026-11-28T22:32:41.213Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome list of Redux examples and middlewares",
