@@ -18,7 +18,7 @@
             "open_issues": 17,
             "owner": "reduxjs",
             "repo": "redux",
-            "stars": 61426,
+            "stars": 61429,
             "topics": [
               "redux"
             ]
@@ -157,7 +157,7 @@
                 "open_issues": 75,
                 "owner": "FormidableLabs",
                 "repo": "spectacle",
-                "stars": 10201,
+                "stars": 10200,
                 "topics": [
                   "keynote",
                   "presentation",
@@ -185,7 +185,7 @@
                 "open_issues": 31,
                 "owner": "markerikson",
                 "repo": "redux-ecosystem-links",
-                "stars": 5191,
+                "stars": 5190,
                 "topics": [
                   "action",
                   "addons",
@@ -746,7 +746,7 @@
                 "open_issues": 142,
                 "owner": "react-boilerplate",
                 "repo": "react-boilerplate",
-                "stars": 29429,
+                "stars": 29430,
                 "topics": [
                   "i18n",
                   "immer",
@@ -778,7 +778,7 @@
                 "open_issues": 419,
                 "owner": "erikras",
                 "repo": "react-redux-universal-hot-example",
-                "stars": 12048,
+                "stars": 12049,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:37:06.588Z"
@@ -2506,7 +2506,7 @@
                     "open_issues": 12,
                     "owner": "reduxjs",
                     "repo": "react-redux",
-                    "stars": 23424,
+                    "stars": 23423,
                     "topics": [
                       "react",
                       "redux"
@@ -2601,7 +2601,7 @@
                     "open_issues": 54,
                     "owner": "redux-observable",
                     "repo": "redux-observable",
-                    "stars": 7804,
+                    "stars": 7803,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:37:06.588Z"
@@ -4128,11 +4128,11 @@
                     "id": 47071941,
                     "language": "JavaScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-24T17:33:17Z",
-                    "open_issues": 15,
+                    "last_commit": "2026-11-29T14:12:41Z",
+                    "open_issues": 16,
                     "owner": "redux-saga",
                     "repo": "redux-saga",
-                    "stars": 22410,
+                    "stars": 22409,
                     "topics": [
                       "effects",
                       "middleware",
@@ -4206,11 +4206,11 @@
                     "id": 38565895,
                     "language": "TypeScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-28T16:56:12Z",
+                    "last_commit": "2026-11-29T21:36:01Z",
                     "open_issues": 149,
                     "owner": "reduxjs",
                     "repo": "redux-devtools",
-                    "stars": 14375,
+                    "stars": 14376,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:37:06.588Z"
@@ -4231,7 +4231,7 @@
                     "open_issues": 265,
                     "owner": "zalmoxisus",
                     "repo": "redux-devtools-extension",
-                    "stars": 13429,
+                    "stars": 13430,
                     "topics": [
                       "debug",
                       "devtools",
@@ -4258,7 +4258,7 @@
                     "open_issues": 496,
                     "owner": "redux-form",
                     "repo": "redux-form",
-                    "stars": 12472,
+                    "stars": 12473,
                     "topics": [
                       "form",
                       "form-validation",
@@ -6221,7 +6221,7 @@
                     "open_issues": 30,
                     "owner": "dvajs",
                     "repo": "dva",
-                    "stars": 16122,
+                    "stars": 16121,
                     "topics": [
                       "dva",
                       "elm",
@@ -6284,7 +6284,7 @@
                     "open_issues": 80,
                     "owner": "relax",
                     "repo": "relax",
-                    "stars": 8086,
+                    "stars": 8085,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:37:06.588Z"
@@ -6874,7 +6874,7 @@
                 "open_issues": 17,
                 "owner": "mobxjs",
                 "repo": "mobx",
-                "stars": 28213,
+                "stars": 28214,
                 "topics": [
                   "javascript",
                   "mobx",
@@ -7081,7 +7081,7 @@
             "open_issues": 32,
             "owner": "anthonyshort",
             "repo": "deku",
-            "stars": 3384,
+            "stars": 3385,
             "topics": []
           },
           "title": "Deku - Functional view library for building UI components as an alternative to React",
@@ -7747,7 +7747,7 @@
                 "open_issues": 15,
                 "owner": "electron-react-boilerplate",
                 "repo": "electron-react-boilerplate",
-                "stars": 24244,
+                "stars": 24242,
                 "topics": [
                   "babel",
                   "boilerplate",
@@ -7895,8 +7895,8 @@
             "id": 41117523,
             "language": "Ruby",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T21:35:39Z",
-            "open_issues": 96,
+            "last_commit": "2026-11-29T12:03:16Z",
+            "open_issues": 98,
             "owner": "shakacode",
             "repo": "react_on_rails",
             "stars": 5190,
@@ -7932,8 +7932,8 @@
             "id": 24088847,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T03:33:54Z",
-            "open_issues": 22,
+            "last_commit": "2026-11-29T22:07:50Z",
+            "open_issues": 19,
             "owner": "shakacode",
             "repo": "react-webpack-rails-tutorial",
             "stars": 1719,
@@ -8201,7 +8201,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:32:41.213Z",
+    "last_updated": "2026-11-29T22:47:12.291Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome list of Redux examples and middlewares",
@@ -8213,7 +8213,7 @@
       "open_issues": 31,
       "owner": "xgrommx",
       "repo": "awesome-redux",
-      "stars": 12303,
+      "stars": 12305,
       "topics": [
         "awesome",
         "awesome-list",
